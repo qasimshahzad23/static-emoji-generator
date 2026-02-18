@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>emoji generator</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: sans-serif;
+        }
+
+        body {
+            width: 100%;
+            height: 100vh;
+        }
+
+        .main {
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+            flex-direction: column;
+        }
+
+        .emoji {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: aqua;
+            font-size: 3.4rem;
+            border: 2px solid brown;
+            padding: 10px;
+            cursor: pointer;
+            font-weight: bold;
+            border-radius: 50%;
+            width: 200px;
+            height: 100px;
+        }
+
+        .main h1 {
+            font-size: 3.4rem;
+            text-shadow: 2px 1px 3px rgb(146, 54, 54);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="main">
+        <h1>Emoji static emoji generator</h1>
+        <div class="emoji" id="emoji"></div>
+    </div>
+    <script>
+        const emoji = document.getElementById('emoji');
+
+        emoji.addEventListener('click', () => {
+            emoji.innerHTML = "💕"
+        })
+    </script>
+</body>
+
+</html>
